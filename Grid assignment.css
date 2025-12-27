@@ -1,0 +1,53 @@
+.Parent {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "left middle right"
+        "search search search";
+
+    grid-template-columns: 20% 40% 40%;
+    grid-template-rows:20% 70% 10%;
+    height: 100vh;
+
+}
+.item1 {
+    grid-area: header;
+    grid-row: 1 / 2;
+    grid-column: 1 / 4;
+    background-color: red;
+}
+.item2 {
+    grid-area: left;
+    grid-row: 2 / 3;
+    grid-column: 1 / 2;
+    background-color: maroon;
+}
+.item3 {
+    grid-area: middle;
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+    background-color: orange;
+
+}
+.item4 {
+    grid-area: right;
+    grid-row: 2 / 3;
+    grid-column: 3 / 4;
+    background-color: lightseagreen;
+}
+.item5 {
+    grid-area: search;
+    grid-row: 3 / 4;
+    grid-column: 1 / 4;
+    background-color: lavenderblush;
+}
+.ece-logo {
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin: 10px;
+}
+
+.item1 {
+    position: relative;
+}

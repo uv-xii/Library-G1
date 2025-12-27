@@ -1,0 +1,24 @@
+#book-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.flying-book {
+  position: absolute;
+  font-size: 30px;
+  animation: fly 3s linear forwards;
+}
+
+@keyframes fly {
+  from {
+    transform: translateX(-50px) rotate(0deg);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(110vw) rotate(720deg);
+    opacity: 0;
+  }
+}
